@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Job Application Form</h2>
+        <form action="https://media2.edu.metropolia.fi/test/form-submission/" method="post">
+            <!-- Full Name -->
+            <div>
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            </div>
+
+            <!-- Job Position -->
+            <div>
+                <label for="position">Job Position</label>
+                <select id="position" name="position" required>
+                    <option value="">Select a position</option>
+                    <option value="developer">Web Developer</option>
+                    <option value="designer">UI/UX Designer</option>
+                    <option value="manager">Project Manager</option>
+                    <option value="tester">Software Tester</option>
+                    <option value="support">Technical Support</option>
+                </select>
+            </div>
+
+            <!-- Phone -->
+            <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g., +358 400 123 456" required>
+            </div>
+
+            <!-- Work Experience -->
+            <div class="full-width">
+                <label for="experience">Work Experience</label>
+                <textarea id="experience" name="experience" placeholder="Describe your work experience..." required></textarea>
+            </div>
+
+            <!-- Terms -->
+            <div class="full-width terms">
+                <label>
+                    <input type="checkbox" name="terms" required>
+                    I agree to the terms and conditions
+                </label>
+            </div>
+
+            <!-- Buttons -->
+            <div class="buttons full-width">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
